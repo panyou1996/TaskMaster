@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Moment Details</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        display: ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.25rem",
+                        lg: "0.5rem",
+                        xl: "0.75rem",
+                        full: "9999px",
+                    },
+                },
+            },
+        };
+    </script>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="flex flex-col min-h-screen">
+<header class="sticky top-0 z-10 flex items-center justify-between p-4 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm border-b border-gray-200 dark:border-gray-800">
+<button class="flex items-center justify-center w-10 h-10 rounded-full text-gray-900 dark:text-white hover:bg-primary/10 dark:hover:bg-primary/20">
+<span class="material-symbols-outlined">
+                    arrow_back_ios_new
+                </span>
+</button>
+<div class="flex items-center gap-2">
+<button class="flex items-center justify-center w-10 h-10 rounded-full text-gray-900 dark:text-white hover:bg-primary/10 dark:hover:bg-primary/20">
+<span class="material-symbols-outlined">
+                        edit
+                    </span>
+</button>
+<button class="flex items-center justify-center w-10 h-10 rounded-full text-gray-900 dark:text-white hover:bg-primary/10 dark:hover:bg-primary/20">
+<span class="material-symbols-outlined">
+                        share
+                    </span>
+</button>
+<button class="flex items-center justify-center w-10 h-10 rounded-full text-gray-900 dark:text-white hover:bg-primary/10 dark:hover:bg-primary/20">
+<span class="material-symbols-outlined">
+                        delete
+                    </span>
+</button>
+</div>
+</header>
+<main class="flex-grow">
+<div class="relative">
+<img alt="Morning Hike" class="w-full h-64 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsNAZbDhiA6T8lrWhnFBRJGODskLtqo4OmvJaPmAOATHyU64o4IkFGF95qpiFiVQlWTygmXOAkBIT8Qi308wl094l4f_BhJRpIwRHqX9Hen3130h0R4ueAxb_qQ02auY1NhLjeNRg9IS7xLmcll-hq0L9hQyXWE7bV9zmwfxDoOZ9oJKDftRqJ3kEBoCVYLD2BQSpbQpB1hwcrBpg-0_hKvHRTaN6BWo6WcB5mKHdzWz4EqgGjGtS89Lw-xU25A_lkf2kJXFYO_N8"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+</div>
+<div class="p-6 space-y-6">
+<div>
+<h1 class="text-3xl font-bold text-gray-900 dark:text-white">
+                        Morning Hike
+                    </h1>
+<p class="text-sm text-gray-500 dark:text-gray-400 mt-1">
+                        Created on July 26, 2023
+                    </p>
+</div>
+<div>
+<label class="block text-base font-medium text-gray-700 dark:text-gray-300" for="notes">Notes</label>
+<textarea class="mt-2 block w-full rounded-lg border-0 bg-gray-100 dark:bg-gray-800 p-4 text-gray-900 dark:text-white placeholder:text-gray-400 dark:placeholder:text-gray-500 focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm sm:leading-6" id="notes" name="notes" readonly="" rows="6">A refreshing start to the day. The air was crisp and the trail was quiet. Managed to catch the sunrise from the peak, a truly breathtaking view. It's moments like these that make waking up early completely worth it. Need to remember to bring more water next time, the ascent was tougher than I remembered.
+</textarea>
+</div>
+<div>
+<h2 class="text-base font-medium text-gray-700 dark:text-gray-300">Tags</h2>
+<div class="flex flex-wrap gap-2 mt-2">
+<span class="inline-flex items-center rounded-full bg-primary/10 px-3 py-1 text-sm font-medium text-primary dark:bg-primary/20 dark:text-primary">#nature</span>
+<span class="inline-flex items-center rounded-full bg-primary/10 px-3 py-1 text-sm font-medium text-primary dark:bg-primary/20 dark:text-primary">#hiking</span>
+<span class="inline-flex items-center rounded-full bg-primary/10 px-3 py-1 text-sm font-medium text-primary dark:bg-primary/20 dark:text-primary">#morning</span>
+</div>
+</div>
+</div>
+</main>
+<footer class="sticky bottom-0 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm border-t border-primary/20 dark:border-primary/30">
+<nav class="flex justify-around items-center h-16">
+<a class="flex flex-col items-center gap-1 text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary" href="#">
+<span class="material-symbols-outlined">
+                        today
+                    </span>
+<span class="text-xs font-medium">Today</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary" href="#">
+<span class="material-symbols-outlined">
+                        list_alt
+                    </span>
+<span class="text-xs font-medium">Lists</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary" href="#">
+<div class="w-12 h-12 flex items-center justify-center bg-primary rounded-full text-white shadow-lg">
+<span class="material-symbols-outlined text-3xl">
+                            add
+                        </span>
+</div>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary" href="#">
+<span class="material-symbols-outlined">
+                        calendar_month
+                    </span>
+<span class="text-xs font-medium">Calendar</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary dark:text-primary" href="#">
+<span class="material-symbols-outlined">
+                        photo_library
+                    </span>
+<span class="text-xs font-bold">Moments</span>
+</a>
+</nav>
+</footer>
+</div>
+
+</body></html>

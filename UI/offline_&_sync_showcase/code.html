@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex flex-col min-h-screen w-full justify-between group/design-root overflow-x-hidden">
+<div class="flex flex-col flex-1 px-6 pt-10">
+<div class="aspect-[4/3] w-full rounded-lg bg-center bg-no-repeat bg-cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCSVef68630SvKrS6IVreC_YzeLJ25fT-xDAnFjWVsDkrhJVp1QjS8nZFiq_1zRTuezU-IxVoDb_16Xw59v2LNZFqkG2yAjDDiMRlaulfxGBQ0u7GXGgGqBrzAtw3OUgeryI-OfoEFugL6v3iG1IAPBYbhxDrJTTJ3NNgf4t2LAU_s_dcjzetjcadk6_yI7ICZDx0fpSe7_CAL6qbFyuWLzbQbqjNxrL6cs1H4Itlf1vk9Lo1Fd8Ul9G6Gb07L6VDkX2cLV09UO7xs");'></div>
+<div class="text-center mt-12">
+<h2 class="text-3xl font-bold text-background-dark dark:text-background-light">Offline-First &amp; Auto Sync</h2>
+<p class="text-base text-background-dark/70 dark:text-background-light/70 mt-4">
+            Access and manage your tasks anytime, anywhere, even without an internet connection. TaskMaster automatically syncs your data when you're back online.
+          </p>
+</div>
+</div>
+<div class="px-6 py-8">
+<div class="flex w-full flex-row items-center justify-center gap-2 mb-8">
+<div class="h-2 w-2 rounded-full bg-primary"></div>
+<div class="h-2 w-2 rounded-full bg-primary/20"></div>
+<div class="h-2 w-2 rounded-full bg-primary/20"></div>
+</div>
+<button class="flex w-full cursor-pointer items-center justify-center rounded-lg h-14 bg-primary text-white text-lg font-bold">
+<span class="truncate">Next</span>
+</button>
+</div>
+</div>
+
+</body></html>

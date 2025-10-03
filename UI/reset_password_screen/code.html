@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TaskMaster - Password Reset</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+          font-variation-settings:
+          'FILL' 0,
+          'wght' 400,
+          'GRAD' 0,
+          'opsz' 24
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-800 dark:text-slate-200">
+<div class="flex flex-col h-screen justify-center items-center p-6">
+<div class="w-full max-w-sm mx-auto">
+<div class="flex flex-col items-center mb-8">
+<div class="bg-primary rounded-xl p-3 mb-4">
+<span class="material-symbols-outlined text-white" style="font-size: 32px;">task_alt</span>
+</div>
+<h1 class="text-2xl font-bold text-slate-900 dark:text-white">TaskMaster</h1>
+</div>
+<div class="text-center mb-8">
+<h2 class="text-3xl font-bold text-slate-900 dark:text-white">Reset Your Password</h2>
+<p class="mt-2 text-slate-600 dark:text-slate-400">We'll send a password reset link to your email.</p>
+</div>
+<div class="space-y-6">
+<div>
+<label class="sr-only" for="email">Email</label>
+<input class="w-full px-4 py-3 rounded-lg bg-white/50 dark:bg-background-dark/50 border border-slate-300 dark:border-slate-700 focus:ring-2 focus:ring-primary focus:border-transparent transition" id="email" placeholder="Enter your email" type="email"/>
+</div>
+<button class="w-full bg-primary text-white font-bold py-3 px-4 rounded-lg hover:bg-primary/90 transition-colors duration-300 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary focus:ring-offset-background-light dark:focus:ring-offset-background-dark">
+                    Send Reset Link
+                </button>
+</div>
+<div class="text-center mt-6">
+<a class="font-medium text-primary hover:underline" href="#">Back to Login</a>
+</div>
+</div>
+</div>
+
+</body></html>

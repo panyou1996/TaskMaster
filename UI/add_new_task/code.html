@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter%3Awght%40400%3B500%3B700%3B900&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            primary: "#137fec",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101922",
+          },
+          fontFamily: {
+            display: ["Inter"],
+          },
+          borderRadius: {
+            DEFAULT: "0.25rem",
+            lg: "0.5rem",
+            xl: "0.75rem",
+            full: "9999px"
+          },
+        },
+      },
+    };
+  </script>
+<title>Add New Task</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex min-h-screen w-full flex-col justify-end bg-black/30">
+<div class="flex flex-col rounded-t-xl bg-background-light dark:bg-background-dark">
+<div class="flex h-5 w-full cursor-grab items-center justify-center">
+<div class="h-1 w-9 rounded-full bg-slate-300 dark:bg-slate-600"></div>
+</div>
+<header class="flex items-center justify-between border-b border-slate-200 px-4 pb-3 pt-2 dark:border-slate-800">
+<button class="flex items-center justify-center rounded-full p-2 text-slate-500 hover:bg-slate-200 dark:text-slate-400 dark:hover:bg-slate-700">
+<span class="material-symbols-outlined">close</span>
+</button>
+<h1 class="text-base font-bold text-slate-900 dark:text-white">Add New Task</h1>
+<button class="rounded-lg px-4 py-1.5 text-sm font-bold text-primary hover:bg-primary/10">Save</button>
+</header>
+<main class="flex-1 overflow-y-auto p-4">
+<div class="space-y-3">
+<input class="w-full rounded-lg border-slate-200 bg-white p-3 text-sm text-slate-900 placeholder:text-slate-500 focus:border-primary focus:ring-primary dark:border-slate-700 dark:bg-slate-800 dark:text-white dark:placeholder:text-slate-400" placeholder="Task title" type="text"/>
+<div class="relative">
+<input class="w-full rounded-lg border-slate-200 bg-white p-3 text-sm text-slate-900 placeholder:text-slate-500 focus:border-primary focus:ring-primary dark:border-slate-700 dark:bg-slate-800 dark:text-white dark:placeholder:text-slate-400" placeholder="Start time" type="datetime-local" value="2024-08-15T10:30"/>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 cursor-pointer text-slate-500 dark:text-slate-400">
+calendar_month
+</span>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<div class="relative">
+<input class="w-full rounded-lg border-slate-200 bg-white p-3 text-sm text-slate-900 placeholder:text-slate-500 focus:border-primary focus:ring-primary dark:border-slate-700 dark:bg-slate-800 dark:text-white dark:placeholder:text-slate-400" placeholder="Due date" type="date" value="2024-08-16"/>
+</div>
+<div class="relative">
+<input class="w-full rounded-lg border-slate-200 bg-white p-3 text-sm text-slate-900 placeholder:text-slate-500 focus:border-primary focus:ring-primary dark:border-slate-700 dark:bg-slate-800 dark:text-white dark:placeholder:text-slate-400" placeholder="Duration (min)" type="number"/>
+</div>
+</div>
+<select class="w-full appearance-none rounded-lg border-slate-200 bg-white p-3 text-sm text-slate-900 focus:border-primary focus:ring-primary dark:border-slate-700 dark:bg-slate-800 dark:text-white">
+<option>List</option>
+<option>Personal</option>
+<option>Work</option>
+</select>
+<div class="flex items-center justify-between rounded-lg bg-white p-3 dark:bg-slate-800">
+<span class="text-sm text-slate-900 dark:text-white">Important</span>
+<label class="relative inline-flex cursor-pointer items-center">
+<input class="peer sr-only" type="checkbox" value=""/>
+<div class="peer h-5 w-9 rounded-full bg-slate-200 after:absolute after:left-[2px] after:top-[2px] after:h-4 after:w-4 after:rounded-full after:border after:border-slate-300 after:bg-white after:transition-all after:content-[''] peer-checked:bg-primary peer-checked:after:translate-x-full peer-checked:after:border-white peer-focus:outline-none peer-focus:ring-2 peer-focus:ring-primary/50 dark:bg-slate-700 dark:border-slate-600 dark:peer-focus:ring-primary/80"></div>
+</label>
+</div>
+<div class="flex items-center justify-between rounded-lg bg-white p-3 dark:bg-slate-800">
+<span class="text-sm text-slate-900 dark:text-white">My Day</span>
+<label class="relative inline-flex cursor-pointer items-center">
+<input class="peer sr-only" type="checkbox" value=""/>
+<div class="peer h-5 w-9 rounded-full bg-slate-200 after:absolute after:left-[2px] after:top-[2px] after:h-4 after:w-4 after:rounded-full after:border after:border-slate-300 after:bg-white after:transition-all after:content-[''] peer-checked:bg-primary peer-checked:after:translate-x-full peer-checked:after:border-white peer-focus:outline-none peer-focus:ring-2 peer-focus:ring-primary/50 dark:bg-slate-700 dark:border-slate-600 dark:peer-focus:ring-primary/80"></div>
+</label>
+</div>
+<div class="flex items-center justify-between rounded-lg bg-white p-3 dark:bg-slate-800">
+<span class="text-sm text-slate-900 dark:text-white">Fixed</span>
+<label class="relative inline-flex cursor-pointer items-center">
+<input class="peer sr-only" type="checkbox" value=""/>
+<div class="peer h-5 w-9 rounded-full bg-slate-200 after:absolute after:left-[2px] after:top-[2px] after:h-4 after:w-4 after:rounded-full after:border after:border-slate-300 after:bg-white after:transition-all after:content-[''] peer-checked:bg-primary peer-checked:after:translate-x-full peer-checked:after:border-white peer-focus:outline-none peer-focus:ring-2 peer-focus:ring-primary/50 dark:bg-slate-700 dark:border-slate-600 dark:peer-focus:ring-primary/80"></div>
+</label>
+</div>
+<textarea class="w-full rounded-lg border-slate-200 bg-white p-3 text-sm text-slate-900 placeholder:text-slate-500 focus:border-primary focus:ring-primary dark:border-slate-700 dark:bg-slate-800 dark:text-white dark:placeholder:text-slate-400" placeholder="Notes" rows="3"></textarea>
+<div>
+<h2 class="mb-1 text-base font-bold text-slate-900 dark:text-white">Subtasks</h2>
+<button class="flex w-full items-center justify-between rounded-lg bg-white p-3 text-left text-sm text-slate-900 hover:bg-slate-50 dark:bg-slate-800 dark:text-white dark:hover:bg-slate-700">
+<span>Add subtask</span>
+<span class="material-symbols-outlined text-slate-500 dark:text-slate-400">add</span>
+</button>
+</div>
+</div>
+</main>
+<div class="h-5 bg-background-light dark:bg-background-dark"></div>
+</div>
+</div>
+
+</body></html>

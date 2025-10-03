@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Overdue Tasks</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#137fec",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101922",
+          },
+          fontFamily: {
+            "display": ["Inter"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "1rem",
+            "xl": "1.5rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="fixed inset-0 bg-black/40 flex justify-center items-end">
+<div class="w-full max-w-lg h-[90vh] bg-white dark:bg-gray-900 flex flex-col rounded-t-xl">
+<div class="flex-shrink-0 flex justify-center py-4 cursor-grab">
+<div class="w-12 h-1.5 bg-gray-300 dark:bg-gray-700 rounded-full"></div>
+</div>
+<header class="flex items-center justify-between px-4 pb-4 flex-shrink-0 border-b border-gray-200 dark:border-gray-800">
+<button class="w-10 h-10 flex items-center justify-center text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-800 rounded-full">
+<span class="material-symbols-outlined text-xl">
+          delete
+        </span>
+</button>
+<h1 class="text-lg font-bold text-gray-900 dark:text-white">Recommend Tasks</h1>
+<button class="w-10 h-10 flex items-center justify-center text-primary hover:bg-primary/10 rounded-full">
+<span class="material-symbols-outlined text-xl">
+          add_task
+        </span>
+</button>
+</header>
+<div class="flex-grow overflow-y-auto p-4 space-y-4">
+<div class="bg-white dark:bg-gray-800 rounded-lg shadow-sm border border-gray-200 dark:border-gray-700">
+<div class="p-4 flex items-start gap-4">
+<div class="flex items-center justify-center rounded-full bg-blue-100 dark:bg-blue-900/50 shrink-0 size-10">
+<span class="material-symbols-outlined text-blue-500 dark:text-blue-400">
+              work
+            </span>
+</div>
+<div class="flex-grow">
+<p class="text-base font-medium text-gray-900 dark:text-white">Finalize project proposal</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Due yesterday</p>
+</div>
+<button class="flex items-center justify-center size-10 rounded-full text-primary bg-primary/10 hover:bg-primary/20 dark:bg-primary/20 dark:hover:bg-primary/30 transition-colors">
+<svg fill="currentColor" height="20" viewBox="0 0 256 256" width="20" xmlns="http://www.w3.org/2000/svg">
+<path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"></path>
+</svg>
+</button>
+</div>
+</div>
+<div class="bg-white dark:bg-gray-800 rounded-lg shadow-sm border border-gray-200 dark:border-gray-700">
+<div class="p-4 flex items-start gap-4">
+<div class="flex items-center justify-center rounded-full bg-green-100 dark:bg-green-900/50 shrink-0 size-10">
+<span class="material-symbols-outlined text-green-500 dark:text-green-400">
+              person
+            </span>
+</div>
+<div class="flex-grow">
+<p class="text-base font-medium text-gray-900 dark:text-white">Schedule dentist appointment</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Due 3 days ago</p>
+</div>
+<button class="flex items-center justify-center size-10 rounded-full text-primary bg-primary/10 hover:bg-primary/20 dark:bg-primary/20 dark:hover:bg-primary/30 transition-colors">
+<svg fill="currentColor" height="20" viewBox="0 0 256 256" width="20" xmlns="http://www.w3.org/2000/svg">
+<path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"></path>
+</svg>
+</button>
+</div>
+</div>
+<div class="bg-white dark:bg-gray-800 rounded-lg shadow-sm border border-gray-200 dark:border-gray-700">
+<div class="p-4 flex items-start gap-4">
+<div class="flex items-center justify-center rounded-full bg-blue-100 dark:bg-blue-900/50 shrink-0 size-10">
+<span class="material-symbols-outlined text-blue-500 dark:text-blue-400">
+              work
+            </span>
+</div>
+<div class="flex-grow">
+<p class="text-base font-medium text-gray-900 dark:text-white">Prepare presentation slides</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Due last week</p>
+</div>
+<button class="flex items-center justify-center size-10 rounded-full text-primary bg-primary/10 hover:bg-primary/20 dark:bg-primary/20 dark:hover:bg-primary/30 transition-colors">
+<svg fill="currentColor" height="20" viewBox="0 0 256 256" width="20" xmlns="http://www.w3.org/2000/svg">
+<path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"></path>
+</svg>
+</button>
+</div>
+</div>
+<div class="bg-white dark:bg-gray-800 rounded-lg shadow-sm border border-gray-200 dark:border-gray-700">
+<div class="p-4 flex items-start gap-4">
+<div class="flex items-center justify-center rounded-full bg-blue-100 dark:bg-blue-900/50 shrink-0 size-10">
+<span class="material-symbols-outlined text-blue-500 dark:text-blue-400">
+              work
+            </span>
+</div>
+<div class="flex-grow">
+<p class="text-base font-medium text-gray-900 dark:text-white">Review client feedback</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Due yesterday</p>
+</div>
+<button class="flex items-center justify-center size-10 rounded-full text-primary bg-primary/10 hover:bg-primary/20 dark:bg-primary/20 dark:hover:bg-primary/30 transition-colors">
+<svg fill="currentColor" height="20" viewBox="0 0 256 256" width="20" xmlns="http://www.w3.org/2000/svg">
+<path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"></path>
+</svg>
+</button>
+</div>
+</div>
+<div class="bg-white dark:bg-gray-800 rounded-lg shadow-sm border border-gray-200 dark:border-gray-700">
+<div class="p-4 flex items-start gap-4">
+<div class="flex items-center justify-center rounded-full bg-purple-100 dark:bg-purple-900/50 shrink-0 size-10">
+<span class="material-symbols-outlined text-purple-500 dark:text-purple-400">
+              home
+            </span>
+</div>
+<div class="flex-grow">
+<p class="text-base font-medium text-gray-900 dark:text-white">Pay monthly bills</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Due 2 weeks ago</p>
+</div>
+<button class="flex items-center justify-center size-10 rounded-full text-primary bg-primary/10 hover:bg-primary/20 dark:bg-primary/20 dark:hover:bg-primary/30 transition-colors">
+<svg fill="currentColor" height="20" viewBox="0 0 256 256" width="20" xmlns="http://www.w3.org/2000/svg">
+<path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"></path>
+</svg>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body></html>

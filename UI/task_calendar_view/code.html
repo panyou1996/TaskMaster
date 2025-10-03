@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            primary: "#137fec",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101922",
+            "foreground-light": "#101922",
+            "foreground-dark": "#f6f7f8",
+            "subtle-light": "#617589",
+            "subtle-dark": "#a0b3c6",
+            "border-light": "#e3e8ee",
+            "border-dark": "#2a3b4c",
+          },
+          fontFamily: {
+            display: ["Inter"],
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "0.75rem",
+            "xl": "1rem",
+            "full": "9999px",
+          },
+        },
+      },
+    };
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100 d-vh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col justify-between group/design-root overflow-x-hidden">
+<div class="flex-grow">
+<header class="flex items-center justify-between p-4 bg-background-light dark:bg-background-dark border-b border-border-light dark:border-border-dark">
+<button class="text-foreground-light dark:text-foreground-dark">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M224 128a8 8 0 0 1-8 8H40a8 8 0 0 1 0-16h176a8 8 0 0 1 8 8ZM40 72h176a8 8 0 0 0 0-16H40a8 8 0 0 0 0 16Zm176 112H40a8 8 0 0 0 0 16h176a8 8 0 0 0 0-16Z"></path>
+</svg>
+</button>
+<h1 class="text-lg font-bold text-foreground-light dark:text-foreground-dark">Calendar</h1>
+<div class="w-6"></div>
+</header>
+<main class="p-4">
+<div class="max-w-md mx-auto bg-background-light dark:bg-background-dark rounded-lg">
+<div class="flex items-center justify-between p-2">
+<button class="p-2 rounded-full hover:bg-primary/10 dark:hover:bg-primary/20 text-foreground-light dark:text-foreground-dark">
+<svg fill="currentColor" height="20" viewBox="0 0 256 256" width="20" xmlns="http://www.w3.org/2000/svg">
+<path d="M165.66 202.34a8 8 0 0 1-11.32 11.32l-80-80a8 8 0 0 1 0-11.32l80-80a8 8 0 0 1 11.32 11.32L91.31 128Z"></path>
+</svg>
+</button>
+<h2 class="text-base font-bold text-foreground-light dark:text-foreground-dark">October 2024</h2>
+<button class="p-2 rounded-full hover:bg-primary/10 dark:hover:bg-primary/20 text-foreground-light dark:text-foreground-dark">
+<svg fill="currentColor" height="20" viewBox="0 0 256 256" width="20" xmlns="http://www.w3.org/2000/svg">
+<path d="m181.66 133.66-80 80a8 8 0 0 1-11.32-11.32L164.69 128 90.34 53.66a8 8 0 0 1 11.32-11.32l80 80a8 8 0 0 1-11.32 11.32Z"></path>
+</svg>
+</button>
+</div>
+<div class="grid grid-cols-7 gap-1 text-center">
+<div class="py-2 text-xs font-bold text-subtle-light dark:text-subtle-dark">S</div>
+<div class="py-2 text-xs font-bold text-subtle-light dark:text-subtle-dark">M</div>
+<div class="py-2 text-xs font-bold text-subtle-light dark:text-subtle-dark">T</div>
+<div class="py-2 text-xs font-bold text-subtle-light dark:text-subtle-dark">W</div>
+<div class="py-2 text-xs font-bold text-subtle-light dark:text-subtle-dark">T</div>
+<div class="py-2 text-xs font-bold text-subtle-light dark:text-subtle-dark">F</div>
+<div class="py-2 text-xs font-bold text-subtle-light dark:text-subtle-dark">S</div>
+<div class="col-start-3"></div>
+<button class="flex items-center justify-center w-10 h-10 mx-auto rounded-full text-sm font-medium text-foreground-light dark:text-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20">1</button>
+<button class="flex items-center justify-center w-10 h-10 mx-auto rounded-full text-sm font-medium text-foreground-light dark:text-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20">2</button>
+<button class="flex items-center justify-center w-10 h-10 mx-auto rounded-full text-sm font-medium text-foreground-light dark:text-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20">3</button>
+<button class="flex items-center justify-center w-10 h-10 mx-auto rounded-full text-sm font-medium text-foreground-light dark:text-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20">4</button>
+<button class="relative flex items-center justify-center w-10 h-10 mx-auto rounded-full text-sm font-medium text-foreground-light dark:text-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20">5<span class="absolute bottom-1 w-1 h-1 bg-primary rounded-full"></span></button>
+<button class="flex items-center justify-center w-10 h-10 mx-auto rounded-full text-sm font-medium text-foreground-light dark:text-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20">6</button>
+<button class="flex items-center justify-center w-10 h-10 mx-auto rounded-full text-sm font-medium text-foreground-light dark:text-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20">7</button>
+<button class="flex items-center justify-center w-10 h-10 mx-auto rounded-full text-sm font-medium text-foreground-light dark:text-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20">8</button>
+<button class="flex items-center justify-center w-10 h-10 mx-auto rounded-full text-sm font-medium text-foreground-light dark:text-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20">9</button>
+<button class="flex items-center justify-center w-10 h-10 mx-auto rounded-full text-sm font-medium text-foreground-light dark:text-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20">10</button>
+<button class="flex items-center justify-center w-10 h-10 mx-auto rounded-full text-sm font-medium text-foreground-light dark:text-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20">11</button>
+<button class="flex items-center justify-center w-10 h-10 mx-auto rounded-full bg-primary text-white text-sm font-medium">12</button>
+<button class="flex items-center justify-center w-10 h-10 mx-auto rounded-full text-sm font-medium text-foreground-light dark:text-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20">13</button>
+<button class="flex items-center justify-center w-10 h-10 mx-auto rounded-full text-sm font-medium text-foreground-light dark:text-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20">14</button>
+<button class="relative flex items-center justify-center w-10 h-10 mx-auto rounded-full text-sm font-medium text-foreground-light dark:text-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20">15<span class="absolute bottom-1 w-1 h-1 bg-primary rounded-full"></span></button>
+<button class="flex items-center justify-center w-10 h-10 mx-auto rounded-full text-sm font-medium text-foreground-light dark:text-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20">16</button>
+<button class="flex items-center justify-center w-10 h-10 mx-auto rounded-full text-sm font-medium text-foreground-light dark:text-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20">17</button>
+<button class="flex items-center justify-center w-10 h-10 mx-auto rounded-full text-sm font-medium text-foreground-light dark:text-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20">18</button>
+<button class="flex items-center justify-center w-10 h-10 mx-auto rounded-full text-sm font-medium text-foreground-light dark:text-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20">19</button>
+<button class="flex items-center justify-center w-10 h-10 mx-auto rounded-full text-sm font-medium text-foreground-light dark:text-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20">20</button>
+<button class="flex items-center justify-center w-10 h-10 mx-auto rounded-full text-sm font-medium text-foreground-light dark:text-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20">21</button>
+<button class="flex items-center justify-center w-10 h-10 mx-auto rounded-full text-sm font-medium text-foreground-light dark:text-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20">22</button>
+<button class="flex items-center justify-center w-10 h-10 mx-auto rounded-full text-sm font-medium text-foreground-light dark:text-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20">23</button>
+<button class="flex items-center justify-center w-10 h-10 mx-auto rounded-full text-sm font-medium text-foreground-light dark:text-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20">24</button>
+<button class="flex items-center justify-center w-10 h-10 mx-auto rounded-full text-sm font-medium text-foreground-light dark:text-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20">25</button>
+<button class="flex items-center justify-center w-10 h-10 mx-auto rounded-full text-sm font-medium text-foreground-light dark:text-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20">26</button>
+<button class="flex items-center justify-center w-10 h-10 mx-auto rounded-full text-sm font-medium text-foreground-light dark:text-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20">27</button>
+<button class="flex items-center justify-center w-10 h-10 mx-auto rounded-full text-sm font-medium text-foreground-light dark:text-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20">28</button>
+<button class="relative flex items-center justify-center w-10 h-10 mx-auto rounded-full text-sm font-medium text-foreground-light dark:text-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20">29<span class="absolute bottom-1 w-1 h-1 bg-primary rounded-full"></span></button>
+<button class="flex items-center justify-center w-10 h-10 mx-auto rounded-full text-sm font-medium text-foreground-light dark:text-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20">30</button>
+<button class="flex items-center justify-center w-10 h-10 mx-auto rounded-full text-sm font-medium text-foreground-light dark:text-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20">31</button>
+</div>
+</div>
+<div class="mt-8">
+<h3 class="text-lg font-bold text-foreground-light dark:text-foreground-dark mb-4">Tasks for October 12</h3>
+<div class="space-y-4">
+<div class="flex items-start space-x-4">
+<div class="flex flex-col items-center">
+<span class="text-sm font-medium text-subtle-light dark:text-subtle-dark">10:00</span>
+<div class="w-px h-16 bg-border-light dark:bg-border-dark mt-2"></div>
+</div>
+<div class="w-full bg-white dark:bg-border-dark p-4 rounded-lg shadow-sm">
+<div class="flex justify-between items-start">
+<h4 class="font-bold text-foreground-light dark:text-foreground-dark">Design team sync</h4>
+<div class="w-6 h-6 rounded-full border-2 border-primary"></div>
+</div>
+<p class="text-sm text-subtle-light dark:text-subtle-dark mt-1">Discuss the new dashboard design.</p>
+<div class="flex items-center space-x-2 mt-3">
+<span class="px-2 py-1 text-xs font-medium bg-blue-100 dark:bg-blue-900/50 text-blue-800 dark:text-blue-300 rounded-full">Work</span>
+<span class="px-2 py-1 text-xs font-medium bg-yellow-100 dark:bg-yellow-900/50 text-yellow-800 dark:text-yellow-300 rounded-full">High Priority</span>
+</div>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="flex flex-col items-center">
+<span class="text-sm font-medium text-subtle-light dark:text-subtle-dark">12:30</span>
+<div class="w-px h-16 bg-border-light dark:bg-border-dark mt-2"></div>
+</div>
+<div class="w-full bg-white dark:bg-border-dark p-4 rounded-lg shadow-sm">
+<div class="flex justify-between items-start">
+<h4 class="font-bold text-foreground-light dark:text-foreground-dark">Lunch with Sarah</h4>
+<div class="w-6 h-6 rounded-full border-2 border-gray-300 dark:border-gray-600"></div>
+</div>
+<p class="text-sm text-subtle-light dark:text-subtle-dark mt-1">Catch up at the new Italian place.</p>
+<div class="flex items-center space-x-2 mt-3">
+<span class="px-2 py-1 text-xs font-medium bg-pink-100 dark:bg-pink-900/50 text-pink-800 dark:text-pink-300 rounded-full">Personal</span>
+</div>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="flex flex-col items-center">
+<span class="text-sm font-medium text-subtle-light dark:text-subtle-dark">15:00</span>
+</div>
+<div class="w-full bg-white dark:bg-border-dark p-4 rounded-lg shadow-sm">
+<div class="flex justify-between items-start">
+<h4 class="font-bold text-foreground-light dark:text-foreground-dark line-through">Finalize Q4 report</h4>
+<div class="w-6 h-6 rounded-full bg-primary flex items-center justify-center text-white">
+<svg fill="currentColor" height="16" viewBox="0 0 256 256" width="16" xmlns="http://www.w3.org/2000/svg">
+<path d="M229.66 77.66a8 8 0 0 1-11.32 0L104 192l-42.34-42.34a8 8 0 0 1 11.32-11.32L104 179.31l114.34-113a8 8 0 0 1 11.32 11.32Z"></path>
+</svg>
+</div>
+</div>
+<p class="text-sm text-subtle-light dark:text-subtle-dark mt-1 line-through">Send the final version to the board.</p>
+<div class="flex items-center space-x-2 mt-3">
+<span class="px-2 py-1 text-xs font-medium bg-blue-100 dark:bg-blue-900/50 text-blue-800 dark:text-blue-300 rounded-full">Work</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+<footer class="sticky bottom-0 bg-background-light dark:bg-background-dark border-t border-border-light dark:border-border-dark">
+<nav class="flex justify-around items-center h-16">
+<a class="flex flex-col items-center justify-center gap-1 text-subtle-light dark:text-subtle-dark hover:text-primary dark:hover:text-primary" href="#">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M120 40V16a8 8 0 0 1 16 0v24a8 8 0 0 1-16 0Zm72 88a64 64 0 1 1-64-64 64.07 64.07 0 0 1 64 64Zm-16 0a48 48 0 1 0-48 48 48.05 48.05 0 0 0 48-48ZM58.34 69.66a8 8 0 0 0 11.32-11.32l-16-16a8 8 0 0 0-11.32 11.32Zm0 116.68-16 16a8 8 0 0 0 11.32 11.32l16-16a8 8 0 0 0-11.32-11.32ZM192 72a8 8 0 0 0 5.66-2.34l16-16a8 8 0 0 0-11.32-11.32l-16 16A8 8 0 0 0 192 72Zm5.66 114.34a8 8 0 0 0-11.32 11.32l16 16a8 8 0 0 0 11.32-11.32ZM48 128a8 8 0 0 0-8-8H16a8 8 0 0 0 0 16h24a8 8 0 0 0 8-8Zm80 80a8 8 0 0 0-8 8v24a8 8 0 0 0 16 0v-24a8 8 0 0 0-8-8Zm112-88H216a8 8 0 0 0 0 16h24a8 8 0 0 0 0-16Z"></path>
+</svg>
+<span class="text-xs font-medium">Today</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-subtle-light dark:text-subtle-dark hover:text-primary dark:hover:text-primary" href="#">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M80 64a8 8 0 0 1 8-8h128a8 8 0 0 1 0 16H88a8 8 0 0 1-8-8Zm136 56H88a8 8 0 0 0 0 16h128a8 8 0 0 0 0-16Zm0 64H88a8 8 0 0 0 0 16h128a8 8 0 0 0 0-16ZM44 52a12 12 0 1 0 12 12 12 12 0 0 0-12-12Zm0 64a12 12 0 1 0 12 12 12 12 0 0 0-12-12Zm0 64a12 12 0 1 0 12 12 12 12 0 0 0-12-12Z"></path>
+</svg>
+<span class="text-xs font-medium">Lists</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-subtle-light dark:text-subtle-dark hover:text-primary dark:hover:text-primary" href="#">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8Z"></path>
+</svg>
+<span class="text-xs font-medium">Add</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-primary" href="#">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M208 32H184V24a8 8 0 0 0-16 0v8H88V24a8 8 0 0 0-16 0v8H48a16 16 0 0 0-16 16v160a16 16 0 0 0 16 16h160a16 16 0 0 0 16-16V48a16 16 0 0 0-16-16Zm0 176H48V88h160Zm0-136H48V48h24v8a8 8 0 0 0 16 0v-8h80v8a8 8 0 0 0 16 0v-8h24Z"></path>
+</svg>
+<span class="text-xs font-medium">Calendar</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-subtle-light dark:text-subtle-dark hover:text-primary dark:hover:text-primary" href="#">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M128 24a104 104 0 1 0 104 104A104.11 104.11 0 0 0 128 24Zm0 192a88 88 0 1 1 88-88 88.1 88.1 0 0 1-88 88Zm64-88a8 8 0 0 1-8 8h-56V72a8 8 0 0 1 16 0v48h40a8 8 0 0 1 8 8Z"></path>
+</svg>
+<span class="text-xs font-medium">Moments</span>
+</a>
+</nav>
+<div class="h-safe-area-bottom bg-background-light dark:bg-background-dark"></div>
+</footer>
+</div>
+
+</body></html>

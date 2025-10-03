@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Moments</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        @supports (grid-template-rows: masonry) {
+            .masonry-grid {
+                grid-template-rows: masonry;
+            }
+        }
+        .masonry-grid {
+            column-count: 2;
+            column-gap: 1rem;
+        }
+        .masonry-grid>div {
+            break-inside: avoid;
+            margin-bottom: 1rem;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="flex flex-col min-h-screen">
+<header class="sticky top-0 z-10 flex items-center justify-between p-4 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm border-b border-gray-200 dark:border-gray-800">
+<div class="w-10"></div>
+<h1 class="text-lg font-bold text-gray-900 dark:text-white flex-1 text-center">Moments</h1>
+<button class="flex items-center justify-center w-10 h-10 rounded-full text-gray-900 dark:text-white hover:bg-primary/10 dark:hover:bg-primary/20">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"></path>
+</svg>
+</button>
+</header>
+<div class="p-4 bg-background-light dark:bg-background-dark border-b border-gray-200 dark:border-gray-800">
+<div class="flex gap-2">
+<div class="relative flex-grow">
+<div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+<svg aria-hidden="true" class="h-5 w-5 text-gray-400" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M9 3.5a5.5 5.5 0 100 11 5.5 5.5 0 000-11zM2 9a7 7 0 1112.452 4.391l3.328 3.329a.75.75 0 11-1.06 1.06l-3.329-3.328A7 7 0 012 9z" fill-rule="evenodd"></path>
+</svg>
+</div>
+<input class="block w-full rounded-full border-0 py-2.5 pl-10 text-gray-900 dark:text-white bg-gray-100 dark:bg-gray-700 placeholder:text-gray-400 dark:placeholder:text-gray-500 focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm sm:leading-6" id="search" name="search" placeholder="Search moments..." type="text"/>
+</div>
+<button class="flex items-center justify-center w-10 h-10 rounded-full text-gray-500 dark:text-gray-400 bg-gray-100 dark:bg-gray-700 hover:bg-gray-200 dark:hover:bg-gray-600">
+<svg class="feather feather-sliders" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg"><line x1="4" x2="4" y1="21" y2="14"></line><line x1="4" x2="4" y1="10" y2="3"></line><line x1="12" x2="12" y1="21" y2="12"></line><line x1="12" x2="12" y1="8" y2="3"></line><line x1="20" x2="20" y1="21" y2="16"></line><line x1="20" x2="20" y1="12" y2="3"></line><line x1="1" x2="7" y1="14" y2="14"></line><line x1="9" x2="15" y1="8" y2="8"></line><line x1="17" x2="23" y1="16" y2="16"></line></svg>
+</button>
+</div>
+</div>
+<main class="flex-grow p-4">
+<div class="masonry-grid">
+<div class="relative overflow-hidden rounded-xl group">
+<img alt="Morning Hike" class="w-full h-auto object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsNAZbDhiA6T8lrWhnFBRJGODskLtqo4OmvJaPmAOATHyU64o4IkFGF95qpiFiVQlWTygmXOAkBIT8Qi308wl094l4f_BhJRpIwRHqX9Hen3130h0R4ueAxb_qQ02auY1NhLjeNRg9IS7xLmcll-hq0L9hQyXWE7bV9zmwfxDoOZ9oJKDftRqJ3kEBoCVYLD2BQSpbQpB1hwcrBpg-0_hKvHRTaN6BWo6WcB5mKHdzWz4EqgGjGtS89Lw-xU25A_lkf2kJXFYO_N8"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-4">
+<h2 class="text-white font-bold">Morning Hike</h2>
+<p class="text-white/80 text-sm mt-1">A refreshing start to the day.</p>
+</div>
+</div>
+<div class="relative overflow-hidden rounded-xl group">
+<img alt="Coffee Break" class="w-full h-auto object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4LkPi-554pVLtZFU9VzJ7AvbOmQgb0OBq1uejeZHCAN7O5noGhKKDJTqHW48g2OTp9mNdUeluHl5A4nT56qPhzbxVZmPCXxtYuBO593HxQ1MM4V20VskOjwlsFKikR_w7v43GVDpU5DfZnQIjWDd40hsVmCePsAZ5uzlmNhYRXfpZNOq2d59xPVbaZJkdFpZnIUwL-dhJs1k-qfGB_LzSgNUX2sEqWFIveUuofJAVU88ajqfpr9EO676xPk_6QThtCo0wG5LWpGk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-4">
+<h2 class="text-white font-bold">Coffee Break</h2>
+</div>
+</div>
+<div class="relative overflow-hidden rounded-xl group">
+<img alt="City Exploration" class="w-full h-auto object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7mD3k0YW0GD_wleUr-sx9MI0AVxfiQo_qqPgI6oM5wXJ92lzu04ldcIoBzuLBfND-zLbKdA9opg58vhCkSQ72Itkq-N40F02ZFaP5R4b2rIwaXEWleHoxdg_OT1sc7q9IluV-F43Q0UV1Vo3LQnk1J3A-oTr9F4gRBtTI5t8vM05yYA6O11ztP2tKeN8prIzVRbmf_td0tsrI3oTjZBWNM5BT7AlUJdvJercd4DRKdtex0d73Aq6MG1BEITciuLsSYeVV-s_Sxjo"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-4">
+<h2 class="text-white font-bold">City Exploration</h2>
+<p class="text-white/80 text-sm mt-1">Discovering hidden gems in the urban jungle.</p>
+</div>
+</div>
+<div class="relative overflow-hidden rounded-xl group">
+<img alt="Sunset View" class="w-full h-auto object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3gRc_wjAHcGEZiGIfxiFNCxn2qx4MZ0e-TdoQYE-CnLYILDugrLJgVS1qtfEeD6CUqR2g5cIS8uTK3sJHLFO51dEM710m5bBt9CHBgf4YxRcpaWw6b3wedA-GusQzyLSkrnE4zegWTNMhm3OLs-efzbrg9idg1Xqz9LSgvPWuX5FgCEIqjACeVPGBCYCAtz7KIckrjqLtfXAUgmiTwGAh2MSoz-CWbXSEbShtFNn-RHVXJaANVEMpRLx4qVoHmAsGknPKarSRMdg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-4">
+<h2 class="text-white font-bold">Sunset View</h2>
+</div>
+</div>
+<div class="relative overflow-hidden rounded-xl group">
+<img alt="Beach Day" class="w-full h-auto object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBC-HRf12GXpLCu7njLx0B5HGuVkynpzsJbCOknz2ZN0p--yrvrCxWQn4w2lGUK2awDbxtctoY_WQ0_Vvj_zrFSbbigmdsvQ5CPNwJAajLIeHaFOQ6xWFklFAu9nGz3Q4_zt6bu4VUaEQzHB1Vn2ZqodmsH_hrHRyassPGCRGWF95hzQkhhYysc2JA_TbcfW3cUt7JNQoYaq8QIPXg2VdX6ZwWihylX6Nr6TXITZKh9oTG5Bs95bGHdCNoDFR8gd1lH7sCWCqAIaRo"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-4">
+<h2 class="text-white font-bold">Beach Day</h2>
+</div>
+</div>
+<div class="relative overflow-hidden rounded-xl group">
+<img alt="Mountain Trail" class="w-full h-auto object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjCA7bedhXJjEg8p72heGvEvasspLTbm5SkRmJAWL_-LbL7n-OSVornVlhe5itoN5324H7MEjNkgeK3hNjnXVgdtouXHRNMpjZNH9UQfP0bwqtPbkp0_AY6fKyFXqZfJDrOCN8fMMutwT5VBdRjs9N1ElrlV_VjNTd6zxokbsNAZE8kzG8gztWt2TdyHqoLsyKG5t8c8h2JtTSUkxA02FCRSr17s4wk3i_oXVNgMvGUB1IkUTwR_EL3SBSdPRJ27Fm-4xDDOIA6Zo"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-4">
+<h2 class="text-white font-bold">Mountain Trail</h2>
+<p class="text-white/80 text-sm mt-1">Conquering new heights.</p>
+</div>
+</div>
+<div class="relative overflow-hidden rounded-xl group">
+<img alt="Park Picnic" class="w-full h-auto object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBz7Kiv7ISSwjEnSs8jXG3WDCN9sxghXv1XlORuNssYcmmhKv8UN81oCtzwDCWymE0nyGn0U0akaqUFBCI2Z2rZsUjst3mnrNZTVBhENajNoq1pxcunZma3EFdqhAEGetelbpf2xGZt4ZYRJr-MMFH0n6UciVN0JJUMiN6OOhypTY-CKHHqVJTaxDJKuUDn3PI-0cO-s9SChsGUVElex1KYFT4MAJQyiwC6MkE1i0PFnrasovF43UcpbQ4gFObea5gADvxhYZk84ZY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-4">
+<h2 class="text-white font-bold">Park Picnic</h2>
+</div>
+</div>
+<div class="relative overflow-hidden rounded-xl group">
+<img alt="Evening Stroll" class="w-full h-auto object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuLU0T-dwiyp-_jza1KhAJTIGuy5EK3VHaCXKmWK-TlluZy5UhOnzlgpdcXHLa-I4P1A20bXgR_R_p3MHFVVGk2g8DaShSS1paeyJVyWVgp6QBIH83ryuqinRG2Tz5QvrGEHunrOv0XnzyBQ_5IzWBZzE5_qsBJptsa_RWIprmrYKIlOtSs5s1Um83av_rqq2ILM88KIAofZgV-SIAxQ4Q7Zp0FG-Jy1Ce1OOJ67xfdAM7HK8X1Bf_n05YL0EVcF9VEGCRynfd298"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-4">
+<h2 class="text-white font-bold">Evening Stroll</h2>
+<p class="text-white/80 text-sm mt-1">A peaceful walk to end the day.</p>
+</div>
+</div>
+</div>
+</main>
+<footer class="sticky bottom-0 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm border-t border-primary/20 dark:border-primary/30">
+<nav class="flex justify-around items-center h-16">
+<a class="flex flex-col items-center gap-1 text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary" href="#">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M208,32H48A16,16,0,0,0,32,48V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V48A16,16,0,0,0,208,32Zm0,16V152h-28.7A15.86,15.86,0,0,0,168,156.69L148.69,176H107.31L88,156.69A15.86,15.86,0,0,0,76.69,152H48V48Zm0,160H48V168H76.69L96,187.31A15.86,15.86,0,0,0,107.31,192h41.38A15.86,15.86,0,0,0,160,187.31L179.31,168H208v40Z"></path></svg>
+<span class="text-xs font-medium">Today</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary" href="#">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M80,64a8,8,0,0,1,8-8H216a8,8,0,0,1,0,16H88A8,8,0,0,1,80,64Zm136,56H88a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Zm0,64H88a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16ZM44,52A12,12,0,1,0,56,64,12,12,0,0,0,44,52Zm0,64a12,12,0,1,0,12,12A12,12,0,0,0,44,116Zm0,64a12,12,0,1,0,12,12A12,12,0,0,0,44,180Z"></path></svg>
+<span class="text-xs font-medium">Lists</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary" href="#">
+<div class="w-12 h-12 flex items-center justify-center bg-primary rounded-full text-white shadow-lg">
+<svg fill="currentColor" height="28" viewBox="0 0 256 256" width="28" xmlns="http://www.w3.org/2000/svg"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"></path></svg>
+</div>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary" href="#">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M208,32H184V24a8,8,0,0,0-16,0v8H88V24a8,8,0,0,0-16,0v8H48A16,16,0,0,0,32,48V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V48A16,16,0,0,0,208,32ZM72,48v8a8,8,0,0,0,16,0V48h80v8a8,8,0,0,0,16,0V48h24V80H48V48ZM208,208H48V96H208V208Z"></path></svg>
+<span class="text-xs font-medium">Calendar</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary dark:text-primary" href="#">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40ZM156,88a12,12,0,1,1-12,12A12,12,0,0,1,156,88ZM40,200V172l52-52,80,80Zm176,0H194.63l-36-36,20-20L216,181.38V200Z"></path></svg>
+<span class="text-xs font-bold">Moments</span>
+</a>
+</nav>
+</footer>
+</div>
+
+</body></html>

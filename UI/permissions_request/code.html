@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TaskMaster - Permissions Request</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#137fec",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101922",
+          },
+          fontFamily: {
+            "display": ["Inter"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark">
+<div class="flex flex-col h-screen justify-between font-display text-slate-800 dark:text-slate-200">
+<header class="flex items-center justify-between p-4">
+<div class="w-12"></div>
+<h1 class="text-lg font-bold text-slate-900 dark:text-white">TaskMaster</h1>
+<div class="w-12 flex justify-end">
+<button class="text-slate-600 dark:text-slate-400">
+<svg class="feather feather-help-circle" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<circle cx="12" cy="12" r="10"></circle>
+<path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+<line x1="12" x2="12.01" y1="17" y2="17"></line>
+</svg>
+</button>
+</div>
+</header>
+<main class="flex-grow flex flex-col items-center justify-center text-center px-6">
+<div class="w-full max-w-sm">
+<div class="mb-8 w-full aspect-square bg-center bg-no-repeat bg-cover rounded-xl" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBVQcwCZqZvatw-6JXKQOfA7nYHaFNN0_nz3595G6vpzkU9sr1dz-yZNh_oyFZ6PSSprxh16TRxgkFU36TZ3U9J__Tad2Xdzk_loVf4h3DxeIeiaG5vct2SEMjErMtbGcs8VLBGkvpUYSDCgnubnyh-i21rfES2tbgyxh5AhbIMLxbV3whzkB7tJTlB1J4FnNdvMfW2Gxd6CVzj-SSaWpP0DzjltybXM7J_iRdQnylmESg79QyPWF4LRNvQrWQ1xDZgJUvAyoXUanY');"></div>
+<h2 class="text-2xl font-bold text-slate-900 dark:text-white mb-2">We Need Your Permission</h2>
+<p class="text-slate-600 dark:text-slate-400 mb-8">
+            To enhance your experience, TaskMaster requires certain permissions. We respect your privacy and ensure your data is secure.
+          </p>
+</div>
+</main>
+<footer class="p-4 pb-8 space-y-4">
+<div class="space-y-3">
+<button class="w-full bg-primary text-white font-bold py-3 rounded-lg hover:bg-primary/90 transition-colors">Allow</button>
+<button class="w-full bg-primary/20 dark:bg-primary/20 text-primary font-bold py-3 rounded-lg hover:bg-primary/30 dark:hover:bg-primary/30 transition-colors">Not Now</button>
+</div>
+<div class="flex justify-center items-center space-x-2 pt-4">
+<div class="w-2 h-2 rounded-full bg-slate-300 dark:bg-slate-700"></div>
+<div class="w-2 h-2 rounded-full bg-slate-800 dark:bg-slate-200"></div>
+<div class="w-2 h-2 rounded-full bg-slate-300 dark:bg-slate-700"></div>
+</div>
+</footer>
+</div>
+
+</body></html>

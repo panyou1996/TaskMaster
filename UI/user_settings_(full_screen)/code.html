@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>User Settings</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#137fec",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101922",
+          },
+          fontFamily: {
+            "display": ["Inter"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "1rem",
+            "xl": "1.5rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark">
+<div class="flex flex-col h-screen justify-end">
+<div class="bg-background-light dark:bg-background-dark rounded-t-xl shadow-2xl">
+<div class="py-3 flex justify-center">
+<div class="w-10 h-1.5 bg-gray-300 dark:bg-gray-600 rounded-full"></div>
+</div>
+<header class="flex items-center justify-between p-4 border-b border-gray-200 dark:border-gray-700">
+<div class="w-10"></div>
+<h1 class="text-lg font-semibold text-gray-900 dark:text-white text-center flex-grow">Settings</h1>
+<button class="text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-800 rounded-full p-2">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"></path>
+</svg>
+</button>
+</header>
+<main class="p-4 space-y-6 overflow-y-auto" style="max-height: calc(100vh - 160px);">
+<section>
+<h2 class="text-sm font-semibold text-gray-500 dark:text-gray-400 px-4 mb-2">ACCOUNT</h2>
+<div class="bg-white dark:bg-gray-800/50 rounded-lg">
+<div class="flex items-center p-4">
+<img alt="Profile picture" class="w-14 h-14 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxtwKDSy5xa7ftImNwz7Wada6aRSzzEYSrhZJ5e4MN_sqCxKCn_InVSqIBiC735FlmHLrlTJc0aZQB3wYCseMoa_sl52vhIEHej_fXAPJ84A5Mgw9ONevPR5_K5ARcCcP0h3pc2LBYK_VbhZMptgBcHCDPgUCtP_sxvNY4EYk42NNKnWyW0VGnhF01mFcRKuFBLeGWsLkusm4jk1Zc2nXBX6fwkCzvDtAIZQ1XiMoeHsp9_oo1_CijtJqPIJzY4U_PWwvBBfgG6WY"/>
+<div class="ml-4">
+<p class="font-semibold text-gray-900 dark:text-white">Jennifer Miller</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">jennifer.miller@email.com</p>
+</div>
+</div>
+</div>
+</section>
+<section>
+<h2 class="text-sm font-semibold text-gray-500 dark:text-gray-400 px-4 mb-2">PREFERENCES</h2>
+<div class="bg-white dark:bg-gray-800/50 rounded-lg divide-y divide-gray-200 dark:divide-gray-700">
+<div class="flex items-center justify-between p-4">
+<div>
+<p class="font-medium text-gray-900 dark:text-white">Notifications</p>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-gray-200 peer-focus:outline-none rounded-full peer dark:bg-gray-700 peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-gray-600 peer-checked:bg-primary"></div>
+</label>
+</div>
+<div class="flex items-center justify-between p-4">
+<p class="font-medium text-gray-900 dark:text-white">Theme</p>
+<div class="flex items-center space-x-2">
+<span class="text-sm text-gray-500 dark:text-gray-400">Light</span>
+<svg class="text-gray-400" fill="currentColor" height="20" viewBox="0 0 256 256" width="20" xmlns="http://www.w3.org/2000/svg">
+<path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"></path>
+</svg>
+</div>
+</div>
+<div class="flex items-center justify-between p-4">
+<p class="font-medium text-gray-900 dark:text-white">Default List</p>
+<div class="flex items-center space-x-2">
+<span class="text-sm text-gray-500 dark:text-gray-400">Personal</span>
+<svg class="text-gray-400" fill="currentColor" height="20" viewBox="0 0 256 256" width="20" xmlns="http://www.w3.org/2000/svg">
+<path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"></path>
+</svg>
+</div>
+</div>
+</div>
+</section>
+<section>
+<h2 class="text-sm font-semibold text-gray-500 dark:text-gray-400 px-4 mb-2">DATA MANAGEMENT</h2>
+<div class="bg-white dark:bg-gray-800/50 rounded-lg divide-y divide-gray-200 dark:divide-gray-700">
+<div class="flex items-center justify-between p-4">
+<p class="font-medium text-gray-900 dark:text-white">Sync Status</p>
+<span class="text-sm text-green-500 dark:text-green-400">Synced just now</span>
+</div>
+<button class="w-full text-left p-4 flex items-center justify-between">
+<span class="font-medium text-primary">Sync Now</span>
+<svg class="text-primary" fill="currentColor" height="20" viewBox="0 0 256 256" width="20" xmlns="http://www.w3.org/2000/svg">
+<path d="M240,56v48a8,8,0,0,1-8,8H184a8,8,0,0,1,0-16H211.4L184.81,71.64l-.25-.24a80,80,0,1,0-1.67,114.78,8,8,0,0,1,11,11.63A95.44,95.44,0,0,1,128,224h-1.32A96,96,0,1,1,195.75,60L224,85.8V56a8,8,0,1,1,16,0Z"></path>
+</svg>
+</button>
+<button class="w-full text-left p-4 flex items-center justify-between">
+<span class="font-medium text-primary">Export Data</span>
+<svg class="text-primary" fill="currentColor" height="20" viewBox="0 0 256 256" width="20" xmlns="http://www.w3.org/2000/svg">
+<path d="M224,152v56a16,16,0,0,1-16,16H48a16,16,0,0,1-16-16V152a8,8,0,0,1,16,0v56H208V152a8,8,0,0,1,16,0Zm-101.66,5.66a8,8,0,0,0,11.32,0l40-40a8,8,0,0,0-11.32-11.32L136,132.69V40a8,8,0,0,0-16,0v92.69L93.66,106.34a8,8,0,0,0-11.32,11.32Z"></path>
+</svg>
+</button>
+</div>
+</section>
+<section>
+<h2 class="text-sm font-semibold text-gray-500 dark:text-gray-400 px-4 mb-2">ABOUT &amp; HELP</h2>
+<div class="bg-white dark:bg-gray-800/50 rounded-lg divide-y divide-gray-200 dark:divide-gray-700">
+<div class="flex items-center justify-between p-4">
+<p class="font-medium text-gray-900 dark:text-white">Version</p>
+<span class="text-sm text-gray-500 dark:text-gray-400">1.0.0</span>
+</div>
+<button class="w-full text-left p-4 flex items-center justify-between">
+<span class="font-medium text-gray-900 dark:text-white">Privacy Policy</span>
+<svg class="text-gray-400" fill="currentColor" height="20" viewBox="0 0 256 256" width="20" xmlns="http://www.w3.org/2000/svg">
+<path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"></path>
+</svg>
+</button>
+<button class="w-full text-left p-4 flex items-center justify-between">
+<span class="font-medium text-gray-900 dark:text-white">Contact Support</span>
+<svg class="text-gray-400" fill="currentColor" height="20" viewBox="0 0 256 256" width="20" xmlns="http://www.w3.org/2000/svg">
+<path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"></path>
+</svg>
+</button>
+</div>
+</section>
+</main>
+</div>
+</div>
+
+</body></html>

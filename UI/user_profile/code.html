@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>User Profile - TaskMaster</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#137fec",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101922",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+      'FILL' 0,
+      'wght' 400,
+      'GRAD' 0,
+      'opsz' 24
+    }
+  </style>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex min-h-screen w-full flex-col justify-between overflow-x-hidden">
+<div class="pb-28">
+<header class="sticky top-0 z-10 flex items-center justify-between bg-background-light/80 p-4 backdrop-blur-sm dark:bg-background-dark/80">
+<button class="flex h-10 w-10 items-center justify-center rounded-full text-black dark:text-white">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold text-black dark:text-white">Profile</h1>
+<div class="h-10 w-10"></div>
+</header>
+<main class="p-4">
+<div class="flex flex-col items-center gap-4">
+<div class="relative">
+<div class="h-32 w-32 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDIHVNINwPwm0A7x6vh73JHMFOS3siZVFMd2WMDQECeS3GLzoXjH1EBHkBf53UPELI_EXsyB93bLove0Je_mQCJRh-tv7LHnJ0uehXq5_vsQivCQDQMJQVp8PkURS22o6ugPzE-llefij17qmHK1kxUgPpAkkQRZ-6YSDRzM0TdjuJOlWqldwtFDKCUL8n0K_n-FKn20EG9OD9OxBNEDDYqLTZMMxvif7iDJBmmzUSyyhaIZYHC38SiafJaXu-Pt5Vv7yTpPQgPVLo");'></div>
+<button class="absolute bottom-0 right-0 flex h-9 w-9 items-center justify-center rounded-full bg-primary text-white">
+<span class="material-symbols-outlined text-xl">edit</span>
+</button>
+</div>
+<div class="text-center">
+<p class="text-2xl font-bold text-black dark:text-white">Sophia Carter</p>
+<p class="text-base text-gray-500 dark:text-gray-400">sophia.carter@email.com</p>
+</div>
+</div>
+<div class="mt-8 space-y-6">
+<div>
+<h2 class="px-4 pb-2 text-lg font-bold text-black dark:text-white">Personal Info</h2>
+<div class="space-y-4 rounded-xl bg-white p-4 dark:bg-background-dark/50">
+<div>
+<label class="text-sm font-medium text-gray-700 dark:text-gray-300" for="username">Username</label>
+<input class="mt-1 block w-full rounded-lg border-gray-300 bg-background-light p-3 text-black focus:border-primary focus:ring-primary dark:border-gray-600 dark:bg-background-dark dark:text-white dark:placeholder-gray-400" id="username" type="text" value="sophia_carter"/>
+</div>
+<div>
+<label class="text-sm font-medium text-gray-700 dark:text-gray-300" for="bio">Bio</label>
+<textarea class="mt-1 block w-full rounded-lg border-gray-300 bg-background-light p-3 text-black focus:border-primary focus:ring-primary dark:border-gray-600 dark:bg-background-dark dark:text-white dark:placeholder-gray-400" id="bio" placeholder="Tell us about yourself..." rows="3">Creative soul, fueled by coffee and good design.</textarea>
+</div>
+</div>
+</div>
+<div>
+<h2 class="px-4 pb-2 text-lg font-bold text-black dark:text-white">Stats</h2>
+<div class="grid grid-cols-2 gap-4">
+<div class="rounded-xl bg-white p-4 text-center dark:bg-background-dark/50">
+<p class="text-3xl font-bold text-primary">125</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Tasks Completed</p>
+</div>
+<div class="rounded-xl bg-white p-4 text-center dark:bg-background-dark/50">
+<p class="text-3xl font-bold text-primary">32</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Moments Created</p>
+</div>
+</div>
+</div>
+<div>
+<h2 class="px-4 pb-2 text-lg font-bold text-black dark:text-white">Account</h2>
+<div class="overflow-hidden rounded-xl bg-white dark:bg-background-dark/50">
+<a class="flex items-center justify-between p-4 transition-colors hover:bg-background-light/50 dark:hover:bg-background-dark" href="#">
+<span class="text-base text-black dark:text-white">Settings</span>
+<span class="material-symbols-outlined text-gray-400">chevron_right</span>
+</a>
+</div>
+</div>
+<div class="mt-8">
+<button class="w-full rounded-xl bg-gray-200/80 p-4 text-center text-red-500 transition-colors hover:bg-gray-300/80 dark:bg-background-dark/70 dark:hover:bg-background-dark">
+<span class="font-medium">Logout</span>
+</button>
+</div>
+</div>
+</main>
+</div>
+<nav class="fixed bottom-0 left-0 right-0 border-t border-gray-200 bg-background-light bg-opacity-90 backdrop-blur-sm dark:border-gray-800 dark:bg-background-dark dark:bg-opacity-90">
+<div class="flex h-16 justify-around">
+<a class="flex flex-col items-center justify-center gap-1 text-gray-500 dark:text-gray-400" href="#">
+<span class="material-symbols-outlined">check_box</span>
+<span class="text-xs font-medium">Today</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-gray-500 dark:text-gray-400" href="#">
+<span class="material-symbols-outlined">list</span>
+<span class="text-xs font-medium">Lists</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-white" href="#">
+<div class="flex h-14 w-14 -translate-y-4 items-center justify-center rounded-full bg-primary shadow-lg">
+<span class="material-symbols-outlined text-3xl">add</span>
+</div>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-gray-500 dark:text-gray-400" href="#">
+<span class="material-symbols-outlined">calendar_today</span>
+<span class="text-xs font-medium">Calendar</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined">photo_library</span>
+<span class="text-xs font-bold">Moments</span>
+</a>
+</div>
+<div class="h-safe-area-bottom bg-background-light dark:bg-background-dark"></div>
+</nav>
+</div>
+
+</body></html>

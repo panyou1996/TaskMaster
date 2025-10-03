@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Edit Moment</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#137fec",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101922",
+          },
+          fontFamily: {
+            "display": ["Inter"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark">
+<div class="relative min-h-screen w-full font-display">
+<div class="absolute inset-0 bg-background-dark/50"></div>
+<div class="absolute bottom-0 left-0 right-0 top-0 flex flex-col">
+<div class="flex-1 bg-background-light dark:bg-background-dark rounded-t-xl flex flex-col">
+<div class="flex items-center justify-between p-4 border-b border-background-light/70 dark:border-background-dark/70">
+<button class="text-background-dark dark:text-background-light p-2 rounded-full hover:bg-background-dark/10 dark:hover:bg-background-light/10">
+<span class="material-symbols-outlined">delete</span>
+</button>
+<h2 class="text-xl font-bold text-background-dark dark:text-background-light text-center">Edit Moment</h2>
+<button class="text-primary p-2 rounded-full font-bold hover:bg-primary/10 dark:hover:bg-primary/20">
+            Save
+          </button>
+</div>
+<div class="flex-1 overflow-y-auto p-4 space-y-6">
+<div>
+<label class="block text-sm font-medium text-background-dark/70 dark:text-background-light/70 mb-1" for="title">Title</label>
+<input class="form-input w-full rounded-lg border-none bg-background-light/70 dark:bg-background-dark/70 text-background-dark dark:text-background-light placeholder-background-dark/40 dark:placeholder-background-light/40 focus:ring-2 focus:ring-primary h-12 px-4" id="title" type="text" value="Trip to the Alps"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-background-dark/70 dark:text-background-light/70 mb-1" for="notes">Notes</label>
+<textarea class="form-textarea w-full rounded-lg border-none bg-background-light/70 dark:bg-background-dark/70 text-background-dark dark:text-background-light placeholder-background-dark/40 dark:placeholder-background-light/40 focus:ring-2 focus:ring-primary p-4" id="notes" rows="4">Had a wonderful time exploring the mountains. The views were breathtaking and the air was so fresh.</textarea>
+</div>
+<div>
+<span class="block text-sm font-medium text-background-dark/70 dark:text-background-light/70 mb-2">Image</span>
+<div class="aspect-[3/2] w-full rounded-lg bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCIK79OtIxNaXS9QqhAJ4akAc8AmtfRKm8UgQVQ1xWbFwSVLTT_X2JOGGUDDX7uxyP3BoHlFmTrdEXpaq4In-LOiXGfUqvMv7wpx4RduALMypHddjCAH7uMJmpuNkRFa51QO8AEthImTixLQ7eSKjMs3eeGyQA4i04CyQk6vpbiuaD-uvJkhFaAdc62sGil8uwwZyEVZhIUq-fNSIh1hGpTjZ6S2U_YYItYHA0Ok5YHk4ZIjJcjSsU1nozQ0sizJp6IJb9aiY9G3sM");'></div>
+<button class="mt-4 w-full h-10 px-4 flex items-center justify-center rounded-lg bg-background-light/70 dark:bg-background-dark/70 text-sm font-bold text-background-dark dark:text-background-light hover:bg-primary/10 dark:hover:bg-primary/20">
+              Replace Image
+            </button>
+</div>
+<div>
+<label class="block text-sm font-medium text-background-dark/70 dark:text-background-light/70 mb-2">Tags</label>
+<div class="flex flex-wrap gap-2">
+<span class="flex items-center bg-primary/20 text-primary text-sm font-semibold px-3 py-1 rounded-full">
+                Travel
+                <button class="ml-1.5 text-primary/70 hover:text-primary">
+<span class="material-symbols-outlined text-base">close</span>
+</button>
+</span>
+<span class="flex items-center bg-primary/20 text-primary text-sm font-semibold px-3 py-1 rounded-full">
+                Mountains
+                <button class="ml-1.5 text-primary/70 hover:text-primary">
+<span class="material-symbols-outlined text-base">close</span>
+</button>
+</span>
+<span class="flex items-center bg-primary/20 text-primary text-sm font-semibold px-3 py-1 rounded-full">
+                Nature
+                <button class="ml-1.5 text-primary/70 hover:text-primary">
+<span class="material-symbols-outlined text-base">close</span>
+</button>
+</span>
+</div>
+<div class="mt-4 flex items-center gap-2">
+<input class="form-input flex-1 rounded-lg border-none bg-background-light/70 dark:bg-background-dark/70 text-background-dark dark:text-background-light placeholder-background-dark/40 dark:placeholder-background-light/40 focus:ring-2 focus:ring-primary h-10 px-4" placeholder="Add a new tag" type="text"/>
+<button class="h-10 px-4 flex items-center justify-center rounded-lg bg-primary text-sm font-bold text-white hover:bg-primary/90">
+                Add
+              </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+</body></html>

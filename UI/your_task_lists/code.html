@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lists</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+        @layer base {
+            :root {
+                --background: 0 0% 100%;
+                --foreground: 224 71.4% 4.1%;
+                --card: 0 0% 100%;
+                --card-foreground: 224 71.4% 4.1%;
+                --popover: 0 0% 100%;
+                --popover-foreground: 224 71.4% 4.1%;
+                --primary: 220.9 39.3% 11%;
+                --primary-foreground: 210 20% 98%;
+                --secondary: 220 14.3% 95.9%;
+                --secondary-foreground: 220.9 39.3% 11%;
+                --muted: 220 14.3% 95.9%;
+                --muted-foreground: 220 8.9% 46.1%;
+                --accent: 220 14.3% 95.9%;
+                --accent-foreground: 220.9 39.3% 11%;
+                --destructive: 0 84.2% 60.2%;
+                --destructive-foreground: 210 20% 98%;
+                --border: 220 13% 91%;
+                --input: 220 13% 91%;
+                --ring: 224 71.4% 4.1%;
+                --radius: 0.5rem;
+            }
+            .dark {
+                --background: 224 71.4% 4.1%;
+                --foreground: 210 20% 98%;
+                --card: 224 71.4% 4.1%;
+                --card-foreground: 210 20% 98%;
+                --popover: 224 71.4% 4.1%;
+                --popover-foreground: 210 20% 98%;
+                --primary: 210 20% 98%;
+                --primary-foreground: 220.9 39.3% 11%;
+                --secondary: 215 27.9% 16.9%;
+                --secondary-foreground: 210 20% 98%;
+                --muted: 215 27.9% 16.9%;
+                --muted-foreground: 217.9 10.6% 64.9%;
+                --accent: 215 27.9% 16.9%;
+                --accent-foreground: 210 20% 98%;
+                --destructive: 0 62.8% 30.6%;
+                --destructive-foreground: 210 20% 98%;
+                --border: 215 27.9% 16.9%;
+                --input: 215 27.9% 16.9%;
+                --ring: 216 12.2% 83.9%;
+            }
+        }
+    </style>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        border: 'hsl(var(--border))',
+                        input: 'hsl(var(--input))',
+                        ring: 'hsl(var(--ring))',
+                        background: 'hsl(var(--background))',
+                        foreground: 'hsl(var(--foreground))',
+                        primary: {
+                            DEFAULT: 'hsl(var(--primary))',
+                            foreground: 'hsl(var(--primary-foreground))'
+                        },
+                        secondary: {
+                            DEFAULT: 'hsl(var(--secondary))',
+                            foreground: 'hsl(var(--secondary-foreground))'
+                        },
+                        destructive: {
+                            DEFAULT: 'hsl(var(--destructive))',
+                            foreground: 'hsl(var(--destructive-foreground))'
+                        },
+                        muted: {
+                            DEFAULT: 'hsl(var(--muted))',
+                            foreground: 'hsl(var(--muted-foreground))'
+                        },
+                        accent: {
+                            DEFAULT: 'hsl(var(--accent))',
+                            foreground: 'hsl(var(--accent-foreground))'
+                        },
+                        popover: {
+                            DEFAULT: 'hsl(var(--popover))',
+                            foreground: 'hsl(var(--popover-foreground))'
+                        },
+                        card: {
+                            DEFAULT: 'hsl(var(--card))',
+                            foreground: 'hsl(var(--card-foreground))'
+                        },
+                    },
+                    borderRadius: {
+                        lg: "var(--radius)",
+                        md: "calc(var(--radius) - 2px)",
+                        sm: "calc(var(--radius) - 4px)",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+            font-family: 'Inter', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings:
+                'FILL' 0,
+                'wght' 400,
+                'GRAD' 0,
+                'opsz' 24
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-foreground">
+<div class="flex flex-col min-h-screen">
+<header class="bg-background/80 backdrop-blur-sm sticky top-0 z-10 border-b border-border">
+<div class="container mx-auto px-4">
+<div class="flex items-center justify-between h-16">
+<button class="w-10 h-10 flex items-center justify-center text-muted-foreground">
+<span class="material-symbols-outlined text-2xl">
+                            search
+                        </span>
+</button>
+<h1 class="text-lg font-bold">Your Task Lists</h1>
+<button class="w-10 h-10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-2xl">
+                            add
+                        </span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-grow container mx-auto px-4 py-6">
+<div class="grid grid-cols-1 gap-4">
+<a class="block bg-card border border-border rounded-xl p-4 active:bg-accent transition-colors" href="#">
+<div class="flex items-center gap-4">
+<div class="flex-shrink-0 flex items-center justify-center w-10 h-10 rounded-lg bg-green-100 dark:bg-green-900/50 text-green-600 dark:text-green-400">
+<span class="material-symbols-outlined">shopping_cart</span>
+</div>
+<div>
+<h2 class="font-semibold text-foreground">Grocery</h2>
+<p class="text-sm text-muted-foreground">3 tasks</p>
+</div>
+</div>
+</a>
+<a class="block bg-card border border-border rounded-xl p-4 active:bg-accent transition-colors" href="#">
+<div class="flex items-center gap-4">
+<div class="flex-shrink-0 flex items-center justify-center w-10 h-10 rounded-lg bg-blue-100 dark:bg-blue-900/50 text-blue-600 dark:text-blue-400">
+<span class="material-symbols-outlined">work</span>
+</div>
+<div>
+<h2 class="font-semibold text-foreground">Work</h2>
+<p class="text-sm text-muted-foreground">8 tasks</p>
+</div>
+</div>
+</a>
+<a class="block bg-card border border-border rounded-xl p-4 active:bg-accent transition-colors" href="#">
+<div class="flex items-center gap-4">
+<div class="flex-shrink-0 flex items-center justify-center w-10 h-10 rounded-lg bg-pink-100 dark:bg-pink-900/50 text-pink-600 dark:text-pink-400">
+<span class="material-symbols-outlined">person</span>
+</div>
+<div>
+<h2 class="font-semibold text-foreground">Personal</h2>
+<p class="text-sm text-muted-foreground">5 tasks</p>
+</div>
+</div>
+</a>
+<a class="block bg-card border border-border rounded-xl p-4 active:bg-accent transition-colors" href="#">
+<div class="flex items-center gap-4">
+<div class="flex-shrink-0 flex items-center justify-center w-10 h-10 rounded-lg bg-purple-100 dark:bg-purple-900/50 text-purple-600 dark:text-purple-400">
+<span class="material-symbols-outlined">flight</span>
+</div>
+<div>
+<h2 class="font-semibold text-foreground">Travel</h2>
+<p class="text-sm text-muted-foreground">12 tasks</p>
+</div>
+</div>
+</a>
+<a class="block bg-card border border-border rounded-xl p-4 active:bg-accent transition-colors" href="#">
+<div class="flex items-center gap-4">
+<div class="flex-shrink-0 flex items-center justify-center w-10 h-10 rounded-lg bg-yellow-100 dark:bg-yellow-900/50 text-yellow-600 dark:text-yellow-400">
+<span class="material-symbols-outlined">shopping_bag</span>
+</div>
+<div>
+<h2 class="font-semibold text-foreground">Shopping</h2>
+<p class="text-sm text-muted-foreground">1 task</p>
+</div>
+</div>
+</a>
+<a class="block bg-card border border-border rounded-xl p-4 active:bg-accent transition-colors" href="#">
+<div class="flex items-center gap-4">
+<div class="flex-shrink-0 flex items-center justify-center w-10 h-10 rounded-lg bg-red-100 dark:bg-red-900/50 text-red-600 dark:text-red-400">
+<span class="material-symbols-outlined">lightbulb</span>
+</div>
+<div>
+<h2 class="font-semibold text-foreground">Ideas</h2>
+<p class="text-sm text-muted-foreground">2 tasks</p>
+</div>
+</div>
+</a>
+</div>
+</main>
+<footer class="sticky bottom-0 bg-background/80 backdrop-blur-sm border-t border-border">
+<nav class="container mx-auto px-4 flex justify-around items-center h-20">
+<a class="flex flex-col items-center gap-1 text-muted-foreground" href="#">
+<span class="material-symbols-outlined text-2xl">
+                        sunny
+                    </span>
+<span class="text-xs font-medium">Today</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">
+                        list_alt
+                    </span>
+<span class="text-xs font-bold">Lists</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-muted-foreground" href="#">
+<span class="material-symbols-outlined text-2xl">
+                        add_circle
+                    </span>
+<span class="text-xs font-medium">Add</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-muted-foreground" href="#">
+<span class="material-symbols-outlined text-2xl">
+                        calendar_month
+                    </span>
+<span class="text-xs font-medium">Calendar</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-muted-foreground" href="#">
+<span class="material-symbols-outlined text-2xl">
+                        photo_library
+                    </span>
+<span class="text-xs font-medium">Moments</span>
+</a>
+</nav>
+</footer>
+</div>
+
+</body></html>

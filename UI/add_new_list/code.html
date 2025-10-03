@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Add New List</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#137fec",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101922",
+            "card-light": "#ffffff",
+            "card-dark": "#1a242e",
+          },
+          fontFamily: {
+            "display": ["Inter"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "0.75rem",
+            "xl": "1rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0,
+      'wght' 400,
+      'GRAD' 0,
+      'opsz' 24
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex min-h-screen w-full flex-col justify-end bg-black/40">
+<div class="flex flex-col rounded-t-xl bg-background-light dark:bg-background-dark">
+<div class="flex w-full items-center justify-center pt-3">
+<div class="h-1.5 w-10 rounded-full bg-gray-300 dark:bg-gray-600"></div>
+</div>
+<header class="flex items-center justify-between p-4">
+<button class="text-primary p-1.5">
+<svg class="feather feather-x" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewBox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg">
+<line x1="18" x2="6" y1="6" y2="18"></line>
+<line x1="6" x2="18" y1="6" y2="18"></line>
+</svg>
+</button>
+<h1 class="text-base font-bold text-gray-900 dark:text-white">Add New List</h1>
+<button class="font-bold text-primary text-base">Create</button>
+</header>
+<main class="flex flex-col gap-4 p-4 pt-0">
+<div class="space-y-2">
+<label class="text-xs font-medium text-gray-500 dark:text-gray-400" for="list-name">List Name</label>
+<input class="w-full rounded-lg border-transparent bg-card-light p-3 text-sm text-gray-900 placeholder-gray-400 focus:border-primary focus:ring-primary dark:bg-card-dark dark:text-white dark:placeholder-gray-500" id="list-name" placeholder="e.g. Groceries" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-medium text-gray-500 dark:text-gray-400">Icon</label>
+<div class="grid grid-cols-7 gap-2">
+<button class="flex h-10 w-10 items-center justify-center rounded-lg bg-card-light text-xl ring-2 ring-primary dark:bg-card-dark">🛒</button>
+<button class="flex h-10 w-10 items-center justify-center rounded-lg bg-card-light text-xl dark:bg-card-dark">🎨</button>
+<button class="flex h-10 w-10 items-center justify-center rounded-lg bg-card-light text-xl dark:bg-card-dark">💼</button>
+<button class="flex h-10 w-10 items-center justify-center rounded-lg bg-card-light text-xl dark:bg-card-dark">✈️</button>
+<button class="flex h-10 w-10 items-center justify-center rounded-lg bg-card-light text-xl dark:bg-card-dark">💪</button>
+<button class="flex h-10 w-10 items-center justify-center rounded-lg bg-card-light text-xl dark:bg-card-dark">❤️</button>
+<button class="flex h-10 w-10 items-center justify-center rounded-lg bg-card-light text-xl dark:bg-card-dark">🏠</button>
+<button class="flex h-10 w-10 items-center justify-center rounded-lg bg-card-light text-xl dark:bg-card-dark">🎁</button>
+<button class="flex h-10 w-10 items-center justify-center rounded-lg bg-card-light text-xl dark:bg-card-dark">💡</button>
+<button class="flex h-10 w-10 items-center justify-center rounded-lg bg-card-light text-xl dark:bg-card-dark">🎉</button>
+<button class="flex h-10 w-10 items-center justify-center rounded-lg bg-card-light text-xl dark:bg-card-dark">🔑</button>
+<button class="flex h-10 w-10 items-center justify-center rounded-lg bg-card-light text-xl dark:bg-card-dark">📚</button>
+<button class="flex h-10 w-10 items-center justify-center rounded-lg bg-card-light text-xl dark:bg-card-dark">📅</button>
+<button class="flex h-10 w-10 items-center justify-center rounded-lg bg-card-light text-xl dark:bg-card-dark">⭐️</button>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-medium text-gray-500 dark:text-gray-400">Color</label>
+<div class="grid grid-cols-7 gap-2">
+<button class="flex h-10 w-10 items-center justify-center rounded-lg bg-card-light p-1.5 dark:bg-card-dark">
+<span class="h-full w-full rounded" style="background-color: #ef4444;"></span>
+</button>
+<button class="flex h-10 w-10 items-center justify-center rounded-lg bg-card-light p-1.5 dark:bg-card-dark">
+<span class="h-full w-full rounded" style="background-color: #f97316;"></span>
+</button>
+<button class="flex h-10 w-10 items-center justify-center rounded-lg bg-card-light p-1.5 ring-2 ring-primary dark:bg-card-dark">
+<span class="h-full w-full rounded" style="background-color: #eab308;"></span>
+</button>
+<button class="flex h-10 w-10 items-center justify-center rounded-lg bg-card-light p-1.5 dark:bg-card-dark">
+<span class="h-full w-full rounded" style="background-color: #22c55e;"></span>
+</button>
+<button class="flex h-10 w-10 items-center justify-center rounded-lg bg-card-light p-1.5 dark:bg-card-dark">
+<span class="h-full w-full rounded" style="background-color: #3b82f6;"></span>
+</button>
+<button class="flex h-10 w-10 items-center justify-center rounded-lg bg-card-light p-1.5 dark:bg-card-dark">
+<span class="h-full w-full rounded" style="background-color: #8b5cf6;"></span>
+</button>
+<button class="flex h-10 w-10 items-center justify-center rounded-lg bg-card-light p-1.5 dark:bg-card-dark">
+<span class="h-full w-full rounded" style="background-color: #ec4899;"></span>
+</button>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-medium text-gray-500 dark:text-gray-400" for="description">Description (Optional)</label>
+<textarea class="w-full rounded-lg border-transparent bg-card-light p-3 text-sm text-gray-900 placeholder-gray-400 focus:border-primary focus:ring-primary dark:bg-card-dark dark:text-white dark:placeholder-gray-500" id="description" placeholder="Add a short description..." rows="2"></textarea>
+</div>
+</main>
+<div class="h-4 bg-background-light dark:bg-background-dark"></div>
+</div>
+</div>
+
+</body></html>

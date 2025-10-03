@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TaskMaster Splash Screen</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="flex flex-col items-center justify-center min-h-screen p-4 text-center">
+<div class="flex flex-col items-center justify-center flex-grow">
+<div class="mb-6 w-32 h-32 flex items-center justify-center">
+<svg class="w-full h-full text-primary" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2ZM9.99 17.33l-4.7-4.7 1.4-1.43 3.3 3.3 7.07-7.07 1.43 1.43-8.5 8.5Z" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h1 class="text-4xl font-bold text-background-dark dark:text-background-light">TaskMaster</h1>
+</div>
+<div class="w-full max-w-xs">
+<p class="text-sm text-background-dark/60 dark:text-background-light/60 mb-2">Loading...</p>
+<div class="w-full bg-background-light/50 dark:bg-background-dark/50 rounded-full h-2">
+<div class="bg-primary h-2 rounded-full" style="width: 75%;"></div>
+</div>
+</div>
+</div>
+
+</body></html>

@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Today - Task Management</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#137fec",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101922",
+            "list-work": "#ffc107",
+            "list-personal": "#4caf50",
+            "list-shopping": "#9c27b0"
+          },
+          fontFamily: {
+            "display": ["Inter"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .timeline::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 2px;
+      height: 100%;
+      background-color: #e5e7eb;
+    }
+    .dark .timeline::before {
+      background-color: #374151;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100 dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col justify-between overflow-x-hidden">
+<div class="flex-grow pb-28">
+<header class="sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="flex items-center justify-between p-4">
+<div class="w-10"></div>
+<h1 class="flex-1 text-center text-lg font-bold text-gray-900 dark:text-white">Today</h1>
+<button class="flex h-10 w-10 items-center justify-center rounded-full text-gray-600 dark:text-gray-300">
+<svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+<path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</button>
+</div>
+</header>
+<main class="px-4">
+<div class="space-y-6">
+<section>
+<div class="grid grid-cols-2 gap-4">
+<a class="flex items-center gap-3 rounded-xl bg-white dark:bg-gray-800 p-3 hover:bg-gray-100 dark:hover:bg-gray-700" href="#">
+<div class="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
+<svg class="h-6 w-6" fill="currentColor" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+<path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm45.66-125.66a8,8,0,0,1,0,11.32L120,136,106.34,122.34a8,8,0,0,1,11.32-11.32L120,124.69l44.34-44.35a8,8,0,0,1,11.32,0Z"></path>
+</svg>
+</div>
+<div>
+<p class="font-medium text-gray-900 dark:text-white">Recommend</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">1 task</p>
+</div>
+</a>
+<a class="flex items-center gap-3 rounded-xl bg-white dark:bg-gray-800 p-3 hover:bg-gray-100 dark:hover:bg-gray-700" href="#">
+<div class="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-lg bg-red-500/10 text-red-500">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M224,96a8,8,0,0,0-8,8v88H40V104a8,8,0,0,0-16,0v88a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V104A8,8,0,0,0,224,96ZM216,40H40A16,16,0,0,0,24,56v24a8,8,0,0,0,8,8H224a8,8,0,0,0,8-8V56A16,16,0,0,0,216,40Zm-8,32H48V56H208Z"></path>
+</svg>
+</div>
+<div>
+<p class="font-medium text-gray-900 dark:text-white">Overdue</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">1 task</p>
+</div>
+</a>
+</div>
+</section>
+<section>
+<h2 class="text-lg font-bold text-gray-900 dark:text-white mb-4">Time-bound Tasks</h2>
+<div class="space-y-4">
+<div class="flex gap-2">
+<div class="flex flex-col items-center w-20 text-center">
+<div class="text-sm font-medium text-gray-900 dark:text-white">10:00</div>
+<div class="flex items-center text-xs text-gray-500 dark:text-gray-400">
+<span class="material-symbols-outlined text-xs mr-0.5">timer</span>
+<span>45m</span>
+</div>
+<div class="text-xs text-gray-400 dark:text-gray-500 mt-1">Fixed</div>
+</div>
+<div class="relative w-6 flex-shrink-0">
+<div class="h-full w-px bg-gray-200 dark:bg-gray-700"></div>
+<div class="absolute left-1/2 top-1.5 h-4 w-4 -translate-x-1/2 rounded border-2 border-primary bg-primary"></div>
+</div>
+<div class="flex-grow -mt-1 w-full">
+<div class="rounded-lg p-3 bg-list-work/30 dark:bg-list-work/20">
+<p class="font-medium text-gray-900 dark:text-white">Meeting with team</p>
+<div class="flex items-center text-sm text-gray-600 dark:text-gray-300 mt-1">
+<div class="w-3 h-3 rounded-full bg-list-work mr-2"></div>
+<span>Work</span>
+</div>
+</div>
+</div>
+</div>
+<div class="flex gap-2">
+<div class="flex flex-col items-center w-20 text-center">
+<div class="text-sm font-medium text-gray-900 dark:text-white">11:00</div>
+<div class="flex items-center text-xs text-gray-500 dark:text-gray-400">
+<span class="material-symbols-outlined text-xs mr-0.5">timer</span>
+<span>1h</span>
+</div>
+<div class="text-xs text-gray-400 dark:text-gray-500 mt-1">Fixed</div>
+</div>
+<div class="relative w-6 flex-shrink-0">
+<div class="h-full w-px bg-gray-200 dark:bg-gray-700"></div>
+<div class="absolute left-1/2 top-1.5 h-4 w-4 -translate-x-1/2 rounded border-2 border-primary bg-background-light dark:bg-background-dark"></div>
+</div>
+<div class="flex-grow -mt-1 w-full">
+<div class="rounded-lg p-3 bg-list-shopping/30 dark:bg-list-shopping/20">
+<p class="font-medium text-gray-900 dark:text-white">Grocery shopping</p>
+<div class="flex items-center text-sm text-gray-600 dark:text-gray-300 mt-1">
+<div class="w-3 h-3 rounded-full bg-list-shopping mr-2"></div>
+<span>Shopping</span>
+</div>
+</div>
+</div>
+</div>
+<div class="flex gap-2">
+<div class="flex flex-col items-center w-20 text-center">
+<div class="text-sm font-medium text-gray-900 dark:text-white">13:00</div>
+<div class="flex items-center text-xs text-gray-500 dark:text-gray-400">
+<span class="material-symbols-outlined text-xs mr-0.5">timer</span>
+<span>1.5h</span>
+</div>
+<div class="text-xs text-gray-400 dark:text-gray-500 mt-1">Fixed</div>
+</div>
+<div class="relative w-6 flex-shrink-0">
+<div class="h-full w-px bg-gray-200 dark:bg-gray-700"></div>
+<div class="absolute left-1/2 top-1.5 h-4 w-4 -translate-x-1/2 rounded border-2 border-primary bg-background-light dark:bg-background-dark"></div>
+</div>
+<div class="flex-grow -mt-1 w-full">
+<div class="rounded-lg p-3 bg-list-personal/30 dark:bg-list-personal/20">
+<p class="font-medium text-gray-900 dark:text-white">Gym session</p>
+<div class="flex items-center text-sm text-gray-600 dark:text-gray-300 mt-1">
+<div class="w-3 h-3 rounded-full bg-list-personal mr-2"></div>
+<span>Personal</span>
+</div>
+</div>
+</div>
+</div>
+<div class="flex gap-2">
+<div class="flex flex-col items-center w-20 text-center">
+<div class="text-sm font-medium text-gray-900 dark:text-white">--:--</div>
+<div class="flex items-center text-xs text-gray-500 dark:text-gray-400">
+<span class="material-symbols-outlined text-xs mr-0.5">timer</span>
+<span>--</span>
+</div>
+<div class="text-xs text-gray-400 dark:text-gray-500 mt-1">Flexible</div>
+</div>
+<div class="relative w-6 flex-shrink-0">
+<div class="h-full w-px bg-gray-200 dark:bg-gray-700"></div>
+<div class="absolute left-1/2 top-1.5 h-4 w-4 -translate-x-1/2 rounded border-2 border-primary bg-background-light dark:bg-background-dark"></div>
+</div>
+<div class="flex-grow -mt-1 w-full">
+<div class="rounded-lg p-3 bg-list-work/30 dark:bg-list-work/20">
+<p class="font-medium text-gray-900 dark:text-white">Prepare presentation</p>
+<div class="flex items-center text-sm text-gray-600 dark:text-gray-300 mt-1">
+<div class="w-3 h-3 rounded-full bg-list-work mr-2"></div>
+<span>Work</span>
+</div>
+</div>
+</div>
+</div>
+<div class="flex gap-2">
+<div class="flex flex-col items-center w-20 text-center">
+<div class="text-sm font-medium text-gray-900 dark:text-white">--:--</div>
+<div class="flex items-center text-xs text-gray-500 dark:text-gray-400">
+<span class="material-symbols-outlined text-xs mr-0.5">timer</span>
+<span>--</span>
+</div>
+<div class="text-xs text-gray-400 dark:text-gray-500 mt-1">Flexible</div>
+</div>
+<div class="relative w-6 flex-shrink-0">
+<div class="h-full w-px bg-gray-200 dark:bg-gray-700"></div>
+<div class="absolute left-1/2 top-1.5 h-4 w-4 -translate-x-1/2 rounded border-2 border-primary bg-background-light dark:bg-background-dark"></div>
+</div>
+<div class="flex-grow -mt-1 w-full">
+<div class="rounded-lg p-3 bg-list-personal/30 dark:bg-list-personal/20">
+<p class="font-medium text-gray-900 dark:text-white">Organize closet</p>
+<div class="flex items-center text-sm text-gray-600 dark:text-gray-300 mt-1">
+<div class="w-3 h-3 rounded-full bg-list-personal mr-2"></div>
+<span>Personal</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section>
+<h2 class="text-lg font-bold text-gray-900 dark:text-white mb-2">Finished Tasks</h2>
+<div class="space-y-2 rounded-lg bg-white dark:bg-gray-800 p-2">
+<a class="flex items-center gap-4 rounded-lg p-2 hover:bg-gray-100 dark:hover:bg-gray-700" href="#">
+<div class="flex h-10 w-10 flex-shrink-0 items-center justify-center">
+<div class="h-5 w-5 rounded-full border-2 border-primary bg-primary flex items-center justify-center">
+<svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"></path>
+</svg>
+</div>
+</div>
+<div class="flex-grow">
+<p class="font-medium text-gray-500 dark:text-gray-400 line-through">Draft presentation</p>
+<p class="text-sm text-gray-400 dark:text-gray-500">Work</p>
+</div>
+<svg class="h-5 w-5 text-gray-400 dark:text-gray-500" fill="currentColor" viewBox="0 0 20 20">
+<path clip-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" fill-rule="evenodd"></path>
+</svg>
+</a>
+</div>
+</section>
+</div>
+</main>
+</div>
+<footer class="fixed bottom-0 left-0 right-0 border-t border-gray-200 dark:border-gray-800 bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-sm">
+<nav class="flex justify-around items-center h-16">
+<a class="flex flex-col items-center justify-center gap-1 text-primary" href="#">
+<svg class="h-6 w-6" fill="currentColor" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+<path d="M128,48a80,80,0,1,0,80,80A80.09,80.09,0,0,0,128,48Zm0,144a64,64,0,1,1,64-64A64.07,64.07,0,0,1,128,192Zm0-168a8,8,0,0,0-8,8v8a8,8,0,0,0,16,0V32A8,8,0,0,0,128,24Zm-88,88a8,8,0,0,0,8-8H32a8,8,0,0,0,0,16h8A8,8,0,0,0,40,112Zm16.49-59.51a8,8,0,1,0-11.32-11.32l-5.65,5.66a8,8,0,0,0,11.31,11.31Zm179,0,5.66-5.65a8,8,0,0,0-11.31-11.31l-5.66,5.65a8,8,0,0,0,11.31,11.31ZM216,120a8,8,0,0,0-8,8,8,8,0,0,0-8-8H184a8,8,0,0,0,0,16h16a8,8,0,0,0,8,8,8,8,0,0,0,8-8,8,8,0,0,0,0-16Zm-27.51,59.51a8,8,0,0,0-11.31,11.31l5.65,5.66a8,8,0,0,0,11.32-11.32ZM128,216a8,8,0,0,0-8,8v8a8,8,0,0,0,16,0v-8A8,8,0,0,0,128,216ZM68.18,190.82a8,8,0,0,0-11.31,11.31l5.65,5.66a8,8,0,0,0,11.32-11.32Z"></path>
+</svg>
+<span class="text-xs font-medium">Today</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-gray-500 dark:text-gray-400" href="#">
+<svg class="h-6 w-6" fill="currentColor" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+<path d="M48,80A16,16,0,1,0,64,64,16,16,0,0,0,48,80Zm176,32H96a8,8,0,0,0,0,16H224a8,8,0,0,0,0-16Zm0-48H96a8,8,0,0,0,0,16H224a8,8,0,0,0,0-16Zm-32,96H96a8,8,0,0,0,0,16h96a8,8,0,0,0,0-16Zm-64-56a16,16,0,1,0-16,16A16,16,0,0,0,128,152Zm0-80a16,16,0,1,0-16,16A16,16,0,0,0,128,72Z"></path>
+</svg>
+<span class="text-xs font-medium">Lists</span>
+</a>
+<a class="absolute left-1/2 -translate-x-1/2 bottom-8 flex h-16 w-16 items-center justify-center rounded-full bg-primary text-white shadow-lg shadow-primary/40" href="#">
+<svg class="h-8 w-8" fill="currentColor" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+<path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"></path>
+</svg>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-gray-500 dark:text-gray-400" href="#">
+<svg class="h-6 w-6" fill="currentColor" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+<path d="M208,32H184V24a8,8,0,0,0-16,0v8H88V24a8,8,0,0,0-16,0v8H48A16,16,0,0,0,32,48V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V48A16,16,0,0,0,208,32ZM208,48V80H48V48H72v8a8,8,0,0,0,16,0V48h80v8a8,8,0,0,0,16,0V48ZM48,208V96H208V208Z"></path>
+</svg>
+<span class="text-xs font-medium">Calendar</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-gray-500 dark:text-gray-400" href="#">
+<svg class="h-6 w-6" fill="currentColor" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+<path d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,160H40V56H216V200ZM120,112a16,16,0,1,1-16-16A16,16,0,0,1,120,112Z"></path>
+</svg>
+<span class="text-xs font-medium">Moments</span>
+</a>
+</nav>
+<div class="h-safe-area-bottom bg-background-light dark:bg-background-dark"></div>
+</footer>
+</div>
+
+</body></html>
